@@ -1,4 +1,4 @@
-# Casos de Teste de API - VADER
+# Plano de Casos de Teste de API - VADER
 
 Fonte: `resources/swagger.json` e implementação em `src`.
 
