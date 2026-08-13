@@ -1,4 +1,4 @@
-## Test Charters para a API de Locação de Equipamentos
+# Test Charters para a API de Locação de Equipamentos
 
 US01 - GET /api/health
 * Explore GET /api/health com métodos HTTP alternativos como POST, PUT, PATCH e DELETE para descobrir se a API rejeita operações não suportadas sem afetar a disponibilidade do health check.
