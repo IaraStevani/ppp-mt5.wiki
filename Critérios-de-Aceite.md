@@ -1,7 +1,7 @@
-## Critérios de Aceite para a API de Locação de Equipamentos 
+# Critérios de Aceite para a API de Locação de Equipamentos 
 
 
-Foco em Verbos (VADER)
+### Foco em Verbos (VADER)
 
 US01 - GET /api/health
 
@@ -31,7 +31,7 @@ US03 - POST /api/auth/login
 
 ✅ Deve rejeitar métodos HTTP diferentes de POST para login, sem processar credenciais fora do fluxo esperado.
 
-Foco em Autorização (VADER)
+### Foco em Autorização (VADER)
 
 US04 - GET /api/equipment
 
@@ -99,7 +99,7 @@ US09 - GET /api/equipment/{id}/status
 
 ✅ Deve bloquear consulta de status sem token, com token inválido ou expirado e retornar 401 (Token ausente ou inválido).
 
-Foco em Regras de Negócio (Datas)
+### Foco em Regras de Negócio (Datas)
 
 US10 - GET /api/rentals
 
@@ -129,7 +129,7 @@ US11 - POST /api/rentals
 
 ✅ Deve bloquear criação de locação sem token, com token inválido ou expirado e retornar 401 (Token ausente ou inválido).
 
-Foco em Dados e Erros (VADER)
+### Foco em Dados e Erros (VADER)
 
 US12 - GET /api/rentals/returns
 
@@ -159,7 +159,7 @@ US13 - POST /api/rentals/returns
 
 ✅ Deve tratar JSON malformado, corpo vazio e campos aninhados inesperados sem retornar erro interno 500.
 
-Foco em Segurança/Entradas
+### Foco em Segurança/Entradas
 
 US14 - Entradas maliciosas em Auth
 
@@ -189,7 +189,7 @@ US16 - Entradas maliciosas em Locações e Devoluções
 
 ✅ Deve manter consistência entre locação, devolução e status do equipamento quando entradas inválidas forem enviadas.
 
-Foco em Responsividade (VADER)
+### Foco em Responsividade (VADER)
 
 US17 - Performance de Listagem
 
