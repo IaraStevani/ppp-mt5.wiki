@@ -2,7 +2,7 @@
 
 Baseado na ISO-29119-3. Origem: heurísticas de teste (Júlio de Lima, ALTR FACE e HTSM de James Bach), conforme o plano de teste da aplicação web. A rastreabilidade usa os IDs da página Requisitos ‐ WEB.
 
-## Caso de Teste 1
+## CT-1: HTML no nome do equipamento
 
 | Campo | Valor |
 |---|---|
@@ -24,7 +24,7 @@ Baseado na ISO-29119-3. Origem: heurísticas de teste (Júlio de Lima, ALTR FACE
 |---|
 | - Equipamento cadastrado com status DISPONÍVEL<br>- Nenhum script foi executado na página |
 
-## Caso de Teste 2
+## CT-2: HTML na condição da devolução
 
 | Campo | Valor |
 |---|---|
@@ -46,7 +46,7 @@ Baseado na ISO-29119-3. Origem: heurísticas de teste (Júlio de Lima, ALTR FACE
 |---|
 | - Locação #101 com status DEVOLVIDA<br>- Equipamento da locação com status DISPONÍVEL |
 
-## Caso de Teste 3
+## CT-3: Locação com devolução anterior ao início
 
 | Campo | Valor |
 |---|---|
@@ -68,7 +68,7 @@ Baseado na ISO-29119-3. Origem: heurísticas de teste (Júlio de Lima, ALTR FACE
 |---|
 | - Nenhuma locação criada<br>- Equipamento permanece DISPONÍVEL |
 
-## Caso de Teste 4
+## CT-4: Datas impossíveis e ano bissexto
 
 | Campo | Valor |
 |---|---|
@@ -90,7 +90,7 @@ Baseado na ISO-29119-3. Origem: heurísticas de teste (Júlio de Lima, ALTR FACE
 |---|
 | - Apenas a locação de 2028 foi criada<br>- Equipamento da locação com status EM LOCAÇÃO |
 
-## Caso de Teste 5
+## CT-5: Nome do equipamento só com espaços
 
 | Campo | Valor |
 |---|---|
@@ -111,7 +111,7 @@ Baseado na ISO-29119-3. Origem: heurísticas de teste (Júlio de Lima, ALTR FACE
 |---|
 | - Nenhum equipamento cadastrado |
 
-## Caso de Teste 6
+## CT-6: Dados mantidos após atualizar a página
 
 | Campo | Valor |
 |---|---|
@@ -133,7 +133,7 @@ Baseado na ISO-29119-3. Origem: heurísticas de teste (Júlio de Lima, ALTR FACE
 |---|
 | - Dados cadastrados mantidos após a atualização da página |
 
-## Caso de Teste 7
+## CT-7: Acesso às áreas sem sessão
 
 | Campo | Valor |
 |---|---|
@@ -154,7 +154,7 @@ Baseado na ISO-29119-3. Origem: heurísticas de teste (Júlio de Lima, ALTR FACE
 |---|
 | - Nenhuma sessão criada<br>- Nenhum dado operacional exibido |
 
-## Caso de Teste 8
+## CT-8: Sessão corrompida no armazenamento
 
 | Campo | Valor |
 |---|---|
@@ -175,7 +175,7 @@ Baseado na ISO-29119-3. Origem: heurísticas de teste (Júlio de Lima, ALTR FACE
 |---|
 | - Sessão restabelecida com dados válidos |
 
-## Caso de Teste 9
+## CT-9: Login com a API sem resposta
 
 | Campo | Valor |
 |---|---|
@@ -196,7 +196,7 @@ Baseado na ISO-29119-3. Origem: heurísticas de teste (Júlio de Lima, ALTR FACE
 |---|
 | - Usuário autenticado após o restabelecimento da conexão |
 
-## Caso de Teste 10
+## CT-10: Navegação e logout em telas pequenas
 
 | Campo | Valor |
 |---|---|
@@ -218,7 +218,7 @@ Baseado na ISO-29119-3. Origem: heurísticas de teste (Júlio de Lima, ALTR FACE
 |---|
 | - Todas as funções de navegação acessíveis em qualquer largura de tela |
 
-## Caso de Teste 11
+## CT-11: Mensagem de validação sobre a janela modal
 
 | Campo | Valor |
 |---|---|
@@ -238,7 +238,7 @@ Baseado na ISO-29119-3. Origem: heurísticas de teste (Júlio de Lima, ALTR FACE
 |---|
 | - Nenhum equipamento cadastrado |
 
-## Caso de Teste 12
+## CT-12: Mensagens em sequência rápida
 
 | Campo | Valor |
 |---|---|
@@ -258,7 +258,7 @@ Baseado na ISO-29119-3. Origem: heurísticas de teste (Júlio de Lima, ALTR FACE
 |---|
 | - Equipamentos "Toast A" e "Toast B" cadastrados |
 
-## Caso de Teste 13
+## CT-13: Nome longo sem espaços
 
 | Campo | Valor |
 |---|---|
@@ -279,7 +279,7 @@ Baseado na ISO-29119-3. Origem: heurísticas de teste (Júlio de Lima, ALTR FACE
 |---|
 | - Equipamento cadastrado e locado |
 
-## Caso de Teste 14
+## CT-14: Indicadores da Visão geral
 
 | Campo | Valor |
 |---|---|
@@ -301,7 +301,7 @@ Baseado na ISO-29119-3. Origem: heurísticas de teste (Júlio de Lima, ALTR FACE
 |---|
 | - Disponíveis + em locação = total<br>- Ocupação + disponibilidade = 100% |
 
-## Caso de Teste 15
+## CT-15: Locação de equipamento já locado
 
 | Campo | Valor |
 |---|---|
@@ -322,7 +322,7 @@ Baseado na ISO-29119-3. Origem: heurísticas de teste (Júlio de Lima, ALTR FACE
 |---|
 | - Apenas a locação original permanece ativa para o equipamento |
 
-## Caso de Teste 16
+## CT-16: Fluxo completo de locação e devolução
 
 | Campo | Valor |
 |---|---|
@@ -345,7 +345,7 @@ Baseado na ISO-29119-3. Origem: heurísticas de teste (Júlio de Lima, ALTR FACE
 |---|
 | - Usuário autenticado<br>- Equipamento "Escavadeira CT16" com status EM LOCAÇÃO |
 
-## Caso de Teste 17
+## CT-17: Fechamento das janelas modais
 
 | Campo | Valor |
 |---|---|
