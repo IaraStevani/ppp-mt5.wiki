@@ -2,6 +2,30 @@
 
 Baseado na ISO-29119-3. Origem: heurísticas de teste (Júlio de Lima, ALTR FACE e HTSM de James Bach), conforme o plano de teste da aplicação web. A rastreabilidade usa os IDs da página Requisitos ‐ WEB.
 
+<details>
+<summary>Índice</summary>
+
+- [CT-1: HTML no nome do equipamento](#ct-1-html-no-nome-do-equipamento)
+- [CT-2: HTML na condição da devolução](#ct-2-html-na-condição-da-devolução)
+- [CT-3: Locação com devolução anterior ao início](#ct-3-locação-com-devolução-anterior-ao-início)
+- [CT-4: Datas impossíveis e ano bissexto](#ct-4-datas-impossíveis-e-ano-bissexto)
+- [CT-5: Nome do equipamento só com espaços](#ct-5-nome-do-equipamento-só-com-espaços)
+- [CT-6: Dados mantidos após atualizar a página](#ct-6-dados-mantidos-após-atualizar-a-página)
+- [CT-7: Acesso às áreas sem sessão](#ct-7-acesso-às-áreas-sem-sessão)
+- [CT-8: Sessão corrompida no armazenamento](#ct-8-sessão-corrompida-no-armazenamento)
+- [CT-9: Login com a API sem resposta](#ct-9-login-com-a-api-sem-resposta)
+- [CT-10: Navegação e logout em telas pequenas](#ct-10-navegação-e-logout-em-telas-pequenas)
+- [CT-11: Mensagem de validação sobre a janela modal](#ct-11-mensagem-de-validação-sobre-a-janela-modal)
+- [CT-12: Mensagens em sequência rápida](#ct-12-mensagens-em-sequência-rápida)
+- [CT-13: Nome longo sem espaços](#ct-13-nome-longo-sem-espaços)
+- [CT-14: Indicadores da Visão geral](#ct-14-indicadores-da-visão-geral)
+- [CT-15: Locação de equipamento já locado](#ct-15-locação-de-equipamento-já-locado)
+- [CT-16: Fluxo completo de locação e devolução](#ct-16-fluxo-completo-de-locação-e-devolução)
+- [CT-17: Fechamento das janelas modais](#ct-17-fechamento-das-janelas-modais)
+
+</details>
+
+
 ## CT-1: HTML no nome do equipamento
 
 | Campo | Valor |
