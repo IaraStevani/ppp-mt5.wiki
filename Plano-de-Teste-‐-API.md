@@ -2,7 +2,25 @@
 
 Fonte: `resources/swagger.json` e implementação em `src`.
 
-# API: Locação de Equipamentos para Construção de Rodovias
+**API: Locação de Equipamentos para Construção de Rodovias**
+
+<details>
+<summary>Índice</summary>
+
+- [Escopo](#escopo)
+- [Pré-condições e Dados de Teste](#pré-condições-e-dados-de-teste)
+- [Fluxo Base E2E](#fluxo-base-e2e)
+- [V - Verbs](#v---verbs)
+- [A - Authorization](#a---authorization)
+- [D - Data](#d---data)
+- [E - Errors](#e---errors)
+- [R - Responsiveness](#r---responsiveness)
+- [Health - Verifica Saúde da API](#health---verifica-saúde-da-api)
+- [Equipamentos](#equipamentos)
+- [Locações e Devoluções](#locações-e-devoluções)
+
+</details>
+
 
 Base URL: `http://localhost:3000`
 
